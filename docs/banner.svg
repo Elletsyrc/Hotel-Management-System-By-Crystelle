@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
-<defs><linearGradient id="g" x1="0" x2="1" y2="1"><stop stop-color="#5B21B6"/><stop offset="1" stop-color="#06B6D4"/></linearGradient></defs>
-<rect width="900" height="220" rx="18" fill="url(#g)"/>
-<g fill="#fff"><rect x="55" y="55" width="110" height="125" rx="6"/><rect x="40" y="180" width="140" height="8"/></g>
-<g fill="#06B6D4"><path d="M72 72h20v20H72zM100 72h20v20h-20zM128 72h20v20h-20zM72 105h20v20H72zM128 105h20v20h-20z"/></g>
-<path fill="#5B21B6" d="M100 105h20v20h-20zM96 142h28v38H96z"/>
-<g fill="#fff" font-family="Segoe UI,Arial,sans-serif"><text x="215" y="108" font-size="42" font-weight="700">Hotel Management System</text>
-<text x="218" y="148" font-size="20">C · Win32 GUI · MySQL / XAMPP</text></g>
-</svg>
