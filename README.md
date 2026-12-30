@@ -130,8 +130,5 @@ Salted SHA-256 password hashes, escaped input, role-based buttons and an audit l
 ## Future Improvements
 Drop-down pickers, multi-room bookings, PDF receipts, graphical charts, backups.
 
-## Contributors
-Add your name and GitHub profile.
-
 ## License
-MIT License. Add a `LICENSE` file with your name before publishing.
+[MIT](LICENSE) Code Solely Created by Crystelle Villanueva
